@@ -1,0 +1,13 @@
+# Compiled Object files
+*.o
+*.exe
+
+# Test output
+*.hex
+temp_out.txt
+temp_test.s
+
+# IDEs
+.vscode/
+.idea/
+.vs/
